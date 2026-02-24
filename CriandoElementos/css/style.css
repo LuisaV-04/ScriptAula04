@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 5px;
+    margin: 10px;
+}
+
+.criar{
+    padding: 5px;
+    margin: 10px;
+}
+
+.estilo{
+    background-color: rgb(0, 140, 255);
+    padding: 25px;
+    margin: 10px;
+    color: white;
+    border-radius: 10px;
+    border: 3px rgb(15, 15, 194) solid;
+    font-size: 20px;
+}
+
+.fundo{
+    background-color: rgb(59, 167, 255);
+}
+
+.dark{
+    background-color: darkblue;
+    color: white;
+}
+
+.light{
+    background-color: white;
+    color: darkblue;
+}
+
+.azul{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+}
+
+.vermelho{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(255, 0, 0);
+    margin-top: 5px;
+}
